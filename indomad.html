@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndoMad</title>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="indomad.css">
+
+     <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                       inter:['Inter','sans-serif'],
+        
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-inter">
+    <div>
+        <header class="flex justify-evenly items-center mx-5 my-6">
+            <!-- <img src="logo.jpg" alt="logo" class="h-7 absolute left-10"/> -->
+            <!-- <div> -->
+            <!-- <h1 class="poppins-black text-3xl cursor-pointer">INDO </h1>
+                <p class="poppins-black text-[#0c579a] text-3xl cursor-pointer">MED</p> -->
+            <img src="./images/indologo.png" alt="logo" class="h-13 w-17 object-cover cursor-pointer mx-0 md:mx-10">
+            <!-- </div> -->
+
+            <div class="flex gap-5 ">
+                <nav class=" hidden lg:flex justify-center items-center gap-10 poppins-regular text-gray-600 ">
+                    <a href="#home" class="hover:text-black">Home</a>
+                    <a href="#about" class="hover:text-black">About</a>
+                    <a href="#studymbbsabroad" class="hover:text-black">Study MBBS Abroad</a>
+                    <a href="#countries" class="hover:text-black">Countries</a>
+                    <a href="#blogs" class="hover:text-black">Blogs</a>
+                    <a href="#service" class="hover:text-black">Services</a>
+                    <a href="#contactus" class="hover:text-black">Contact Us</a>
+
+                </nav>
+
+            </div>
+
+            <div class="flex gap-5">
+                <button
+                    class="border border-solid border-[#0c579a] rounded-xl lg:ml-5 lg:px-6 px-3 lg:py-3  py-1 w-fit flex text-[#0c579a] cursor-pointer hover:scale-105 transition-all duration-300 poppins-regular">SIGN
+                    UP
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#0c579a">
+                        <path d="m216-160-56-56 464-464H360v-80h400v400h-80v-264L216-160Z" />
+                    </svg>
+                </button>
+                <img src="./images/hamburger.svg" alt="hambarger" class=" h-7 bg-white/40 backdrop-blur-lg lg:hidden " />
+
+            </div>
+
+        </header>
+
+        <!-- home -->
+
+        <section id="home">
+            <div class="lg:my-10 md:my-5 md:mx-5 lg-mx-0 flex flex-col justify-between md:flex-row">
+
+                <!-- left text area -->
+                <div class="lg:w-1/2 w-full lg:px-20 px-5">
+                    <h1
+                        class="lg:text-5xl md:text-3xl text-xl poppins-semibold leading-tight lg:mb-10 mb-5 lg:mt-5 mt-2">
+                        Study MBBS Abroad made easier with
+                        IndoMed Educare</h1>
+                    <p class="text-gray-500 mb-10">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut
+                        repellat, nostrum atque ullam sit saepe, ipsum natus quibusdam a eaque, eligendi voluptate! A
+                        voluptatem provident molestias praesentium unde deleniti molestiae.</p>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button
+                            class="border border-solid border-[#0c579a] rounded-xl lg:px-6 px-2 lg:py-3 py-2 w-fit flex gap-3 text-[#0c579a] cursor-pointer hover:bg-[#0c579a] transition-all duration-300 hover:text-white poppins-regular uppercase">discover
+                            More
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                                fill="#0c579a">
+                                <path d="m216-160-56-56 464-464H360v-80h400v400h-80v-264L216-160Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="border border-solid border-[#0c579a] rounded-xl lg:px-6 px-2 lg:py-3 py-2 w-fit flex gap-3 text-[#0c579a] cursor-pointer hover:bg-[#0c579a] transition-all duration-300 hover:text-white poppins-regular uppercase">contact
+                            us
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                                fill="#0c579a">
+                                <path d="m216-160-56-56 464-464H360v-80h400v400h-80v-264L216-160Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!--right img -->
+
+                <div class="lg:w-1/2 w-full md:p-10 p-2">
+                    <img src="./images/home.jpg" alt="doctor"
+                        class="object-cover   lg:h-[400px] h-[250px] w-fit rounded-2xl  ">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- about -->
+
+        <section>
+            <div class="flex flex-col lg:flex-row gap-10 md:px-15 px-5 md:py-10 py-5">
+                <!-- left text area -->
+                <div class="lg:w-1/2 w-full">
+                    <h1 class="lg:text-5xl md:text-2xl text-xl poppins-semibold leading-tight mb-5 md:mb-10 lg:mt-5 mt-0">Best
+                        Study MBBS Consultants in India
+                    </h1>
+                    <p class="md:mb-10 mb-5 text-gray-500 poppins-light text-sm">Indomed Educare is revolutionizing the
+                        aspirations of students who dream to Study MBBS Abroad. With personalized guidance from
+                        experienced experts, students can now make well-informed decisions about their careers,
+                        combining innovation and expertise to achieve their goals.</p>
+                    <p class="md:mb-10 mb-5 text-gray-500 poppins-light text-sm">With over 14 years of experience, We are proud
+                        to say that we are one of the top study MBBS abroad Consultancy in Chennai India, we have
+                        successfully placed over 5000 students in top universities across 250+ destinations worldwide.
+                    </p>
+                    <div class="flex flex-row gap-3 mb-5 ">
+                        <img src="./images/checkbox.png" alt="check" class="lg:h-8 h-6 lg:w-auto w-7 object-cover">
+                        <div>
+                            <h3 class="poppins-semibold mb-2"> Building Stronger Business Foundations</h3>
+                            <p class="text-gray-500 text-sm">On the other hand,we denounce with righteous indignation
+                                and dislike men who are so beguiled and demoralized</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-row gap-3 mb-5">
+                        <img src="./images/checkbox.png" alt="check" class="lg:h-8 h-6 lg:w-auto w-7 object-cover">
+                        <div>
+                            <h3 class="poppins-semibold mb-2"> Building Stronger Business Foundations</h3>
+                            <p class="text-gray-500 text-sm">On the other hand,we denounce with righteous indignation
+                                and dislike men who are so beguiled and demoralized</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- right img -->
+
+                <div class="lg:w-1/2 w-full flex flex-row gap-5 overflow-x-auto">
+                    <img src="./images/aboutus1.jpg" alt="doctor"
+                        class=" rounded-xl w-[400px] h-[500px]  lg:w-[40%]  lg:h-full  object-cover">
+                    <div class="flex flex-row lg:flex-col gap-5">
+                        <img src="./images/home.jpg" alt="doctor"
+                            class="w-[400px] h-[500px] lg:w-full lg:h-[70%] object-cover  rounded-xl">
+                        <div class="border rounded-xl w-full p-5 bg-[#284e90] text-white">
+                            <h3 class="poppins-semibold text-lg mb-2"> Building Stronger Business Foundations</h3>
+                            <p class="poppins-extralight text-[12px]">On the other hand,we denounce with righteous
+                                indignation and dislike men who are so beguiled and demoralized</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- business consulting -->
+
+        <section class="my-0 md:my-5 px-6 py-5 md:py-10">
+            <h3 class="uppercase poppins-medium text-gray-500 mb-3">Business Consulting</h3>
+
+            <!-- texts -->
+            <div class="flex flex-col md:flex-row items-center gap-10 ">
+
+                <h1 class="lg:text-4xl md:text-2xl text-xl poppins-semibold max-w-md">Best Contries To study MBBS Abroad
+                </h1>
+
+                <div class="flex gap-5 items-start lg:w-[40%] w-fit">
+                    <img src="./images/rightarrow.jpg" alt="arrow" class="lg:h-15 h-10 bg-white">
+                    <p class="text-gray-500 text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit. At aliquid rerum, ullam dicta doloribus adipisci minus excepturi, maxime architecto
+                        ilis voluptates
+                        quaerat...</p>
+                </div>
+            </div>
+
+            <!-- images -->
+            <div class="flex gap-5 mx-5 my-5 lg:mx-10  no-scroll-bar overflow-x-auto">
+                <div class="min-w-[250px] h-[300px] relative overflow-hidden rounded-xl ">
+                    <img src="./images/russia.jpg" alt="russia"
+                        class="w-full h-full object-cover absolute z-10  rounded-lg cursor-pointer hover:scale-105 transition-all duration-300" />
+                    <p class="poppins-semibold text-white text-lg absolute z-30 bottom-3 left-3  ">Russia</p>
+                </div>
+                <div class="min-w-[250px] h-[300px] relative overflow-hidden rounded-xl">
+                    <img src="./images/china.jpg" alt="china"
+                        class="w-full h-full object-cover absolute z-10 rounded-lg cursor-pointer hover:scale-105 transition-all duration-300">
+                    <p class="poppins-semibold text-white text-lg absolute z-30  bottom-3 left-3  ">China</p>
+                </div>
+                <div class="min-w-[250px] h-[300px] relative overflow-hidden rounded-xl">
+                    <img src="./images/georgia.jpg" alt="georgia"
+                        class="w-full h-full object-cover absolute z-10 rounded-lg cursor-pointer hover:scale-105 transition-all duration-300">
+                    <p class="poppins-semibold text-white text-lg absolute z-30 bottom-3 left-3  ">Georgia</p>
+                </div>
+                <div class="min-w-[250px] h-[300px] relative overflow-hidden rounded-xl">
+                    <img src="./images/russia.jpg" alt="kazahasthan"
+                        class="w-full h-full object-cover absolute z-10 rounded-lg cursor-pointer hover:scale-105 transition-all duration-300">
+                    <p class="poppins-semibold text-white text-lg absolute z-30 bottom-3 left-3  ">Kazahasthan</p>
+                </div>
+                <div class="min-w-[250px] h-[300px] relative overflow-hidden rounded-xl">
+                    <img src="./images/china.jpg" alt="uk"
+                        class="w-full h-full object-cover absolute z-10 rounded-lg cursor-pointer hover:scale-105 transition-all duration-300">
+                    <p class="poppins-semibold text-white text-lg absolute z-30 bottom-3 left-3  ">UK</p>
+                </div>
+                <div class="min-w-[250px] h-[300px] relative overflow-hidden rounded-xl">
+                    <img src="./images/georgia.jpg" alt="usa"
+                        class="w-full h-full object-cover absolute z-10 rounded-lg cursor-pointer hover:scale-105 transition-all duration-300">
+                    <p class="poppins-semibold text-white text-lg absolute z-30 bottom-3 left-3  ">USA</p>
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <!-- beneficial -->
+
+        <section class="lg:p-20  mx-5">
+            <h1 class="lg:text-4xl md:text-2xl text-xl  poppins-semibold mb-5">How is MBBS abroad Beneficial?</h1>
+
+            <!-- texts -->
+            <div class="flex flex-col md:flex-row  justify-between items-center  gap-5">
+                <p class="text-gray-500 text-md w-full md:w-2/3">Studying MBBS abroad comes with a range of advantages that are
+                    worth
+                    considering.Here are some of the
+                    key benefits of pursuing your medical degree abroad</p>
+                <button
+                    class="uppercase w-fit flex gap-2 justify-center items-center border rounded-lg  bg-[#284e90] cursor-pointer hover:bg-[#1b325b] transition-all duration-300 text-white lg:px-3 px-2 lg:py-3 py-2 text-sm">
+                    More Services
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#0c579a" class="bg-white/40">
+                        <path d="m216-160-56-56 464-464H360v-80h400v400h-80v-264L216-160Z" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- our beneficials -->
+
+            <div class="lg:mt-20 mt-7 flex flex-col md:flex-row gap-5 flex-wrap ">
+                <div class="flex gap-5 w-full md:w-1/3 mb-5 flex-grow">
+                    <img src="./images/money.png" alt="money" class="h-12 bg-[#284e90] rounded-full p-2 ">
+                    <div>
+                        <h3 class="poppins-semibold mb-3">Affordable Fees</h3>
+                        <ul class="list-disc">
+                            <li class="text-sm  poppins-light">Studying MBBS abroad can be more cost-effective than
+                                studying
+                                in India, with many universities
+                                offering tuition fees that are lower than Indian institutions.</li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="flex gap-5  w-full md:w-1/3 mb-5 flex-grow">
+                    <img src="./images/teacher.png" alt="ratio" class="h-12 bg-[#284e90] rounded-full p-2">
+                    <div>
+                        <h3 class="poppins-semibold mb-3">Favourable Teacher-Student Ratio</h3>
+                        <ul class="list-disc">
+                            <li class="text-sm  poppins-light">
+                                Many universities abroad have a more favourable
+                                teacher-student ratio, which means that you'll
+                                receive more personalized attention from your professors.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="flex gap-5  w-full md:w-1/3 mb-5 flex-grow">
+                    <img src="./images/global.png" alt="global" class="h-12 bg-[#284e90] rounded-full p-2">
+                    <div>
+                        <h3 class="poppins-semibold mb-3">
+                            Globally-Recognized Degrees </h3>
+                        <ul class="list-disc">
+                            <li class="text-sm  poppins-light">
+                                The degrees offered by many international universities are
+                                globally recognized, which means that
+                                you'll have more opportunities to pursue your career in medicine around the world.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="flex gap-5  w-full md:w-1/3 mb-5 flex-grow">
+                    <img src="./images/xam.png" alt="" class="h-12 bg-[#284e90] rounded-full p-2">
+                    <div>
+                        <h3 class="poppins-semibold mb-3">No IELTS/TOEFL Needed</h3>
+                        <ul class="list-disc">
+                            <li class="text-sm  poppins-light">
+                                In some countries, you may not need to take the IELTS/TOEFL
+                                exams to be eligible for admission,
+                                which can save you time and money.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="flex gap-5  w-full md:w-1/3 mb-5 flex-grow">
+                    <img src="./images/low mark.png" alt="" class="h-12 bg-[#284e90] rounded-full p-2">
+                    <div>
+                        <h3 class="poppins-semibold mb-3">Low NEET Cut-off</h3>
+                        <ul class="list-disc">
+                            <li class="text-sm  poppins-light">
+                                In many countries, the NEET cutoff score is lower than in
+                                India, which means that you may have a
+                                better chance of securing a seat in a medical college abroad.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- we offer -->
+
+        <section class="bg-[#234581] text-white lg:px-20 px-5 lg:py-10 py-5">
+            <h1 class="uppercase poppins-regular text-white/50 mb-3">What we offer</h1>
+            <h1 class="lg:text-4xl md:text-2xl text-xl poppins-semibold md:mb-15 mb-5">We Provide Best Educational
+                Services</h1>
+
+            <div class="flex gap-8  overflow-x-auto no-scroll-bar">
+
+                <div class="flex flex-col gap-5">
+
+                    <div class="relative group min-w-[250px] h-[350px] cursor-pointer">
+                        <img src="./images/counseling.webp" alt="counseling"
+                            class=" absolute z-10 w-full h-full object-cover rounded-2xl mb-5   group-hover:scale-90 transition-all duration-300 " />
+                        <button
+                            class="absolute z-40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                 bg-lime-500 text-white px-4 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                            Read More
+                        </button>
+                        <div
+                            class="bg-black/45 rounded-2xl transition-all duration-300 group-hover:scale-90 absolute  opacity-0 group-hover:opacity-100 z-10 w-full h-full">
+                        </div>
+                    </div>
+                    <p class="poppins-semibold text-sm">Counseling</p>
+
+                </div>
+
+                <div class="flex flex-col gap-5">
+                    <div class="relative group min-w-[250px] h-[350px] cursor-pointer">
+                        <img src="./images/travel.webp" alt="travel"
+                            class=" absolute z-10 w-full h-full object-cover rounded-2xl mb-5   group-hover:scale-90 transition-all duration-300 " />
+                        <button
+                            class="absolute z-40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                 bg-lime-500 text-white px-4 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">Read
+                            More</button>
+                        <div
+                            class="bg-black/45 rounded-2xl transition-all duration-300 group-hover:scale-90 absolute  opacity-0 group-hover:opacity-100 z-10 w-full h-full">
+                        </div>
+                    </div>
+                    <p class="poppins-semibold text-sm">Travel Arrangements</p>
+
+                </div>
+
+                <div class="flex flex-col gap-5">
+                    <div class="relative group min-w-[250px] h-[350px] cursor-pointer">
+                        <img src="./images/accommodation.webp" alt="accommodation"
+                            class="absolute z-10 w-full h-full object-cover rounded-2xl mb-5   group-hover:scale-90 transition-all duration-300 "/>
+                        <button
+                            class="absolute z-40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                 bg-lime-500 text-white px-4 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">Read
+                            More</button>
+                        <div
+                            class="bg-black/45 rounded-2xl transition-all duration-300 group-hover:scale-90 absolute  opacity-0 group-hover:opacity-100 z-10 w-full h-full">
+                        </div>
+
+                    </div>
+                    <p class="poppins-semibold text-sm">Accommodation</p>
+
+                </div>
+
+
+
+                <div class="flex flex-col gap-5">
+                    <div class="relative group min-w-[250px] h-[350px] cursor-pointer">
+                        <img src="./images/university.webp" alt="universities"
+                            class=" absolute z-10 w-full h-full object-cover rounded-2xl mb-5   group-hover:scale-90 transition-all duration-300 " />
+                        <button
+                            class="absolute z-40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                 bg-lime-500 text-white px-4 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">Read
+                            More</button>
+                        <div
+                            class="bg-black/45 rounded-2xl transition-all duration-300 group-hover:scale-90 absolute  opacity-0 group-hover:opacity-100 z-10 w-full h-full">
+                        </div>
+
+                    </div>
+                    <p class="poppins-semibold text-sm">University Selection</p>
+                </div>
+
+
+                <div class="flex flex-col gap-5">
+                    <div class="relative group min-w-[250px] h-[350px] cursor-pointer">
+                        <img src="./images/admission.webp" alt="admission"
+                            class=" absolute z-10 w-full h-full object-cover rounded-2xl mb-5   group-hover:scale-90 transition-all duration-300 " />
+                        <button
+                            class="absolute z-40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                 bg-lime-500 text-white px-4 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">Read
+                            More</button>
+                        <div
+                            class="bg-black/45 rounded-2xl transition-all duration-300 group-hover:scale-90 absolute  opacity-0 group-hover:opacity-100 z-10 w-full h-full">
+                        </div>
+                    </div>
+                    <p class="poppins-semibold text-sm">Admission</p>
+                </div>
+
+
+                <div class="flex flex-col gap-5">
+                    <div class="relative group min-w-[250px] h-[350px] cursor-pointer">
+                        <img src="./images/documents.webp" alt="documantation"
+                            class=" absolute z-10 w-full h-full object-cover rounded-2xl mb-5   group-hover:scale-90 transition-all duration-300 " />
+                        <button
+                            class="absolute z-40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
+                 bg-lime-500 text-white px-4 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">Read
+                            More</button>
+                        <div
+                            class="bg-black/45 rounded-2xl transition-all duration-300 group-hover:scale-90 absolute  opacity-0 group-hover:opacity-100 z-10 w-full h-full">
+                        </div>
+                    </div>
+                    <p class="poppins-semibold text-sm">Documentation</p>
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <!-- review -->
+
+        <section class="lg:my-10 my-5 lg:px-10 px-5">
+            <div class="flex  items-start  gap-3 lg:mb-3">
+                <div class="pt-2">
+                    <p class="border-[1.5px] border-solid border-[#234682] rounded-full w-5 mb-1 ml-5"></p>
+                    <p class="border-[1.5px] border-solid border-[#234682] rounded-full w-5 mb-5 ml-3"></p>
+                </div>
+                <div class="">
+                    <h3 class="uppercase text-[#234682] poppins-medium">Testimonials</h3>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between">
+                <h3 class="md:text-4xl text-xl poppins-semibold md:mb-15 mb-2 mt-2 ">What Our Student Says!</h3>
+                <div class="flex ">
+                    <img src="./images/leftarrow.png" alt="left" class="h-[50px] cursor-pointer hover:bg-[#234682]">
+                    <img src="./images/right.png" alt="right" class="h-[50px] cursor-pointer hover:bg-[#234682]">
+
+                </div>
+            </div>
+
+            <!-- review -->
+            <div class="flex justify-start items-center gap-5 overflow-x-auto no-scroll-bar mt-5 ">
+                <div
+                    class=" min-w-[380px]  border border-solid border-gray-300 px-6 py-4 text-black/65 cursor-pointer hover:bg-[#234682]  hover:text-white  transition-all duration-300">
+                    <div class="flex flex-wrap justify-center items-center gap-5">
+                        <img src="./images/review1.webp" alt="man" class="h-[50px] w-[50px] rounded-full object-cover">
+                        <img src="./images/5star blue.jpg" alt="rating" class="h-5 bg-white hover:bg-[#234682] cursor-pointer transition-all duration-300">
+                        <img src="./images/Doublequotation.png" alt="Doublequotation" class="h-[50px]">
+                    </div>
+                    <p class=" my-5"> "There anyone who loves or pursues nor desires to obtain pain of
+                        itself, bet it is pain, but because
+                        occasionally can packages as their default all the Lorem Ipsum generators on the Internet tend
+                        to
+                        repeat predefined." </p>
+                    <h4 class="font-semibold mb-5">MD - Doctor of Medicine</h4>
+                </div>
+
+                <div
+                    class=" min-w-[380px] border border-solid border-gray-300 px-6 py-4 text-black/65 cursor-pointer hover:bg-[#234682]  hover:text-white  transition-all duration-300">
+                    <div class="flex flex-wrap justify-center items-center gap-5">
+                        <img src="./images/review2.webp" alt="man" class="h-[50px] w-[50px] rounded-full object-cover">
+                        <img src="./images/5star blue.jpg" alt="rating" class="h-5 bg-white hover:bg-[#234682] cursor-pointer transition-all duration-300">
+                        <img src="./images/Doublequotation.png" alt="Doublequotation" class="h-[50px]">
+                    </div>
+
+                    <p class=" my-5"> "There anyone who loves or pursues nor desires to obtain pain of
+                        itself, bet it is pain, but because
+                        occasionally can packages as their default all the Lorem Ipsum generators on the Internet tend
+                        to
+                        repeat predefined." </p>
+                    <h4 class="font-semibold mb-5">MD - Doctor of Medicine</h4>
+
+                </div>
+                <div
+                    class=" min-w-[380px] border border-solid border-gray-300 px-6 py-4 text-black/65 cursor-pointer hover:bg-[#234682]  hover:text-white  transition-all duration-300">
+                    <div class="flex flex-wrap justify-center items-center gap-5">
+                        <img src="./images/review1.webp" alt="man" class="h-[50px] w-[50px] rounded-full object-cover">
+                        <img src="./images/5star blue.jpg" alt="rating" class="h-5 bg-white hover:bg-[#234682] cursor-pointer transition-all duration-300">
+                        <img src="./images/Doublequotation.png" alt="Doublequotation" class="h-[50px]">
+                    </div>
+
+                    <p class=" my-5"> "There anyone who loves or pursues nor desires to obtain pain of
+                        itself, bet it is pain, but because
+                        occasionally can packages as their default all the Lorem Ipsum generators on the Internet tend
+                        to
+                        repeat predefined." </p>
+                    <h4 class="font-semibold mb-5">MD - Doctor of Medicine</h4>
+
+                </div>
+                <div
+                    class=" min-w-[380px] border border-solid border-gray-300 px-6 py-4 text-black/65 cursor-pointer hover:bg-[#234682]  hover:text-white  transition-all duration-300">
+                    <div class="flex flex-wrap justify-center items-center gap-5">
+                        <img src="./images/review2.webp" alt="man" class="h-[50px] w-[50px] rounded-full object-cover">
+                        <img src="./images/5star blue.jpg" alt="rating" class="h-5 bg-white hover:bg-[#234682] cursor-pointer transition-all duration-300">
+                        <img src="./images/Doublequotation.png" alt="Doublequotation" class="h-[50px]">
+                    </div>
+
+                    <p class=" my-5"> "There anyone who loves or pursues nor desires to obtain pain of
+                        itself, bet it is pain, but because
+                        occasionally can packages as their default all the Lorem Ipsum generators on the Internet tend
+                        to
+                        repeat predefined." </p>
+                    <h4 class="font-semibold mb-5">MD - Doctor of Medicine</h4>
+
+                </div>
+                <div
+                    class=" min-w-[380px] border border-solid border-gray-300 px-6 py-4 text-black/65 cursor-pointer hover:bg-[#234682]  hover:text-white  transition-all duration-300">
+                    <div class="flex flex-wrap justify-center items-center gap-5">
+                        <img src="./images/review1.webp" alt="man" class="h-[50px] w-[50px] rounded-full object-cover">
+                        <img src="./images/5star blue.jpg" alt="rating" class="h-5 bg-white hover:bg-[#234682] cursor-pointer transition-all duration-300">
+                        <img src="./images/Doublequotation.png" alt="Doublequotation" class="h-[50px]">
+                    </div>
+
+                    <p class=" my-5"> "There anyone who loves or pursues nor desires to obtain pain of
+                        itself, bet it is pain, but because
+                        occasionally can packages as their default all the Lorem Ipsum generators on the Internet tend
+                        to
+                        repeat predefined." </p>
+                    <h4 class="font-semibold mb-5">MD - Doctor of Medicine</h4>
+
+                </div>
+                <div
+                    class=" min-w-[380px] border border-solid border-gray-300 px-6 py-4 text-black/65 cursor-pointer hover:bg-[#234682]  hover:text-white  transition-all duration-300">
+                    <div class="flex flex-wrap justify-center items-center gap-5">
+                        <img src="./images/review2.webp" alt="man" class="h-[50px] w-[50px] rounded-full object-cover">
+                        <img src="./images/5star blue.jpg" alt="rating" class="h-5 bg-white hover:bg-[#234682] cursor-pointer transition-all duration-300">
+                        <img src="./images/Doublequotation.png" alt="Doublequotation" class="h-[50px]">
+                    </div>
+
+                    <p class=" my-5"> "There anyone who loves or pursues nor desires to obtain pain of
+                        itself, bet it is pain, but because
+                        occasionally can packages as their default all the Lorem Ipsum generators on the Internet tend
+                        to
+                        repeat predefined." </p>
+                    <h4 class="font-semibold mb-5">MD - Doctor of Medicine</h4>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- contact us -->
+
+        <section class="bg-white pb-5 lg:pb-80">
+
+
+            <div
+                class="bg-[#89d22c] flex flex-col lg:flex-row justify-between items-center px-5 py-5 lg:px-24 xl:px-30  lg:py-10 ">
+
+                <!-- left  text -->
+
+                <div class="w-full lg:w-1/2 lg:space-y-6 space-y-2">
+                    <div>
+                        <h3 class="uppercase poppins-medium">Contact us</h3>
+                        <h1 class="text-xl md:text-2xl lg:text-4xl poppins-bold leading-tight text-black/60 mt-2">If You
+                            Have Any
+                            Queries, Please Feel Free To Contact Us</h1>
+                        <p class="text-sm poppins-extralight mt-4">Lorem ipsum dolor sit amet consectetur, adipisicing
+                            elit.
+                            Soluta ducimus totam neque, odit maxime perferendis magni autem? Maxime suscipit aut placeat
+                            rerum, blanditiis, exercitationem, et laboriosam corrupti ipsum obcaecati sequi.</p>
+                    </div>
+                    <div class="flex flex-col lg:flex-row lg:gap-5 gap-2 lg:mt-6 mt-2 flex-wrap">
+                        <div
+                            class="flex flex-wrap gap-3 items-center border border-white/40 w-fit lg:p-2 p-1 lg:my-5 my-3">
+                            <img src="./images/phone.png" alt="callus" class="h-10">
+                            <div>
+                                <h3 class="text-sm">Call Us EveryDay</h3>
+                                <h4 class="text-sm md:text-lg poppins-medium">+123 556 8824</h4>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-wrap gap-3 items-center border border-white/40 w-fit lg:p-2 p-1 lg:my-5 my-3 ">
+                            <img src="./images/email.png" alt="emailus" class="h-10">
+                            <div>
+                                <h3 class="text-sm">Email Drop Us</h3>
+                                <h4 class="text-sm md:text-lg  poppins-medium">Consulter@gmail.com</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- right form -->
+
+                <div
+                    class="w-full md:w-[380px] relative lg:top-40 shadow-md shadow-black/5  bg-white rounded-md lg:p-8 p-2 mt-10 lg:mt-20 ">
+                    <div class="flex  items-start gap-3 mt-5">
+                        <div class="pt-2">
+                            <p class="border border-solid border-[#234682] rounded-full w-5 mb-1  ml-5"></p>
+                            <p class="border border-solid border-[#234682] rounded-full w-5 mb-5 ml-3"></p>
+                        </div>
+                        <div>
+                            <h3 class="uppercase text-[#234682] poppins-medium">Get in touch</h3>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-5">Free Consultation</h3>
+                    <form class=" space-y-5 ">
+
+                        <input type="text" id="name" placeholder="Your Name" class="border rounded-sm w-full p-2" />
+                        <input type="email" id="email" placeholder="Your e-mail" class="border rounded-sm w-full p-2" />
+                        <input type="text" id="subject" placeholder="Subject" class="border rounded-sm w-full p-2" />
+
+                        <textarea id="text" placeholder="Your Message" rows="4"
+                            class="border rounded-sm w-full p-2"></textarea>
+
+                        <button
+                            class="flex justify-center items-center gap-2 bg-[#344e00] text-white border px-6 py-4 cursor-pointer hover:bg-[#263110]">Free
+                            Consultant
+                            <img src="./images/doubleright.png" alt="forward" class="h-5 " />
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- footer -->
+
+        <footer class="bg-[#0d111c] text-white">
+            <div class="flex  flex-wrap gap-10 px-5 py-5   lg:gap-20  lg:px-20  lg:py-20 ">
+                <div class="text-white md:w-1/4">
+                    <img src="./images/indologo.png" alt="logo" class="h-15 bg-white rounded-lg ">
+                    <p class="mt-3 text-gray-400 text-sm poppins-light">Lorem ipsum dolor sit amet consectetur
+                        adipisicing elit. Velit porro placeat minus nisi reprehenderit nihil dicta quos iste omnis. </p>
+                    <p class="mt-5 text-gray-400 poppins-semibold">subscribe to people First Dispatch</p>
+                    <div class="flex flex-wrap gap-3 mt-2">
+                        <input type="email" id="mail" placeholder="Your Email Address"
+                            class="flex-1 min-w-[200px] border  text-sm poppins-light border-white rounded-3xl text-center text-black bg-white px-2 py-2">
+                        <button
+                            class="uppercase border  border-[#0c579a] rounded-3xl bg-[#0c579a] hover:bg-[#15436c] transition-all duration-300 px-3 py-2 text-sm">subscribe</button>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 ">
+                        <p class="text-gray-400 text-sm">Follow us</p>
+                        <img src="./images/fb.png" alt="fb" class="h-7 rounded-full" />
+                        <img src="./images/insta.jpg" alt="insta" class="h-7 rounded-full" />
+                        <img src="./images/twitter.png" alt="twitter" class="h-7 rounded-full" />
+                    </div>
+                </div>
+                <div class="md:w-[100px] w-fit">
+                    <h3 class="poppins-bold mb-2 ">Company</h3>
+                    <p class="text-gray-400 text-sm mb-2">Home</p>
+                    <p class="text-gray-400 text-sm mb-2">Features</p>
+                    <p class="text-gray-400 text-sm mb-2">Join Now</p>
+                    <p class="text-gray-400 text-sm mb-2">Contact</p>
+                </div>
+                <div class="md:w-[100px] w-fit">
+                    <h3 class="poppins-bold mb-2">About</h3>
+                    <p class="text-gray-400 text-sm mb-2">Home</p>
+                    <p class="text-gray-400 text-sm mb-2">About Us</p>
+                    <p class="text-gray-400 text-sm mb-2">OOur Service</p>
+                    <p class="text-gray-400 text-sm mb-2">Our Team</p>
+                </div>
+                <div class="md:w-[100px] w-fit">
+                    <h3 class="poppins-bold mb-2">Navigation</h3>
+                    <p class="text-gray-400 text-sm mb-2">Home</p>
+                    <p class="text-gray-400 text-sm mb-2">About Us</p>
+                    <p class="text-gray-400 text-sm mb-2">OOur Service</p>
+                    <p class="text-gray-400 text-sm mb-2">Our Team</p>
+                    <p class="text-gray-400 text-sm mb-2">OOur Service</p>
+                    <p class="text-gray-400 text-sm mb-2">Our Team</p>
+                </div>
+                <div class="w-fit sm:w-[20%]">
+                    <h3 class="poppins-bold mb-2">Contact</h3>
+                    <p class="text-gray-400 text-sm">info@indomad.org</p>
+                    <p class="text-gray-400 text-sm">180020 89848</p>
+                    <p class="text-gray-400 text-sm">No 5,Crown Court,No.128,4th FLoor,Cathel
+                        Road,Gobalapuram,Chennai-600086</p>
+                </div>
+            </div>
+            <hr class="border-white/30">
+            <div class=" text-center lg:mt-10 mt-5">
+                <h1 class="text-[10px] text-gray-400">&copy2014 Business Consulting. IndoMed Educare All Right Reserved.
+                </h1>
+            </div>
+    </div>
+    </div>
+
+
+    </footer>
+    </div>
+</body>
+
+</html
